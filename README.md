@@ -14,7 +14,7 @@ My goal is to become a **Network Automation Engineer**.
 - **Computer Hardware Basics (Level 1)**
 
 ## 🛠️ Skills
-Python| Computer Networking | Computer Hardware | Windows & Ubuntu Setup | Git & GitHub
+OSI Model| Python| Computer Networking | Computer Hardware | Windows & Ubuntu Setup | Git & GitHub
 
 ## 📂 Projects
 - 🔧 In progress: PC Disassembly & Assembly 
