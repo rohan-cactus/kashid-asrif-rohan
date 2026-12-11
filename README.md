@@ -17,7 +17,7 @@ My goal is to become a **Network Automation Engineer**.
 OSI Model | TCP/IP | Python | Computer Networking | Computer Hardware | Windows & Ubuntu Setup | Git & GitHub
 
 ## 📂 Projects
-- 🔧 In progress: PC Disassembly & Assembly 
+- 🔧 PC Disassembly & Assembly 
 
 ## 🌱 Next Goals
 - Build Python + networking projects 
